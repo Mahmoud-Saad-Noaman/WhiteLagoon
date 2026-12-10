@@ -153,7 +153,7 @@ The seeded admin account is created in `WhiteLagoon.Infrastructure/Data/DbInitia
 
 To try the customer flow, register a new account (it gets the `Customer` role), pick a villa, choose a check-in date and nights, finalize the booking and pay with a Stripe test card in test mode.
 
-## Screenshots
+<!-- ## Screenshots -->
 
 <!-- TODO: add screenshot of the home page with the villa list -->
 <!-- TODO: add screenshot of the villa detail page -->
@@ -164,6 +164,6 @@ To try the customer flow, register a new account (it gets the `Customer` role), 
 
 **Mahmoud Noaman** ([GitHub](https://github.com/Mahmoud-Saad-Noaman))
 
-## License
+<!-- ## License -->
 
 <!-- TODO: add a LICENSE file (MIT is a common choice) and name it here -->
